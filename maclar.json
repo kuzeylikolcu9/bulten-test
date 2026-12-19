@@ -1,17 +1,8 @@
 {
-  "updatedAt": "2026-12-19T21:57:39.540Z",
-  "count": 883,
+  "updatedAt": "2026-12-19T21:59:03.933Z",
+  "count": 845,
   "oranli_mac_sayisi": 0,
   "matches": [
-    {
-      "id": 1066958020,
-      "tarih_tr": "2027-04-16",
-      "saat_tr": "03:00",
-      "ev_sahibi": "Euroleague",
-      "deplasman": "Lig Etabını Kim Lider Bitirir?",
-      "anahtar": "2027-04-16|euroleague|lig etabini kim lider bitirir",
-      "oranlar": null
-    },
     {
       "id": 1067036512,
       "tarih_tr": "2026-12-20",
@@ -121,7 +112,7 @@
       "oranlar": null
     },
     {
-      "id": 1066668828,
+      "id": 1068062778,
       "tarih_tr": "2026-12-20",
       "saat_tr": "19:00",
       "ev_sahibi": "El Ahly (Mıs)",
@@ -256,12 +247,12 @@
       "oranlar": null
     },
     {
-      "id": 1067903062,
+      "id": 1068076880,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Vitoria SC",
-      "deplasman": "Povoa De Varzim AC",
-      "anahtar": "2026-12-20|vitoria|povoa de varzim ac",
+      "saat_tr": "18:00",
+      "ev_sahibi": "Madeira Sad",
+      "deplasman": "Porto",
+      "anahtar": "2026-12-20|madeira sad|porto",
       "oranlar": null
     },
     {
@@ -706,7 +697,7 @@
       "oranlar": null
     },
     {
-      "id": 1063772179,
+      "id": 1068091732,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:00",
       "ev_sahibi": "S. Cherepovets",
@@ -895,15 +886,6 @@
       "oranlar": null
     },
     {
-      "id": 1066871251,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Toronto Marlies",
-      "deplasman": "Laval Rocket",
-      "anahtar": "2026-12-20|toronto marlies|laval rocket",
-      "oranlar": null
-    },
-    {
       "id": 1067453672,
       "tarih_tr": "2026-12-20",
       "saat_tr": "05:00",
@@ -991,15 +973,6 @@
       "ev_sahibi": "Bakersfield Condors",
       "deplasman": "San Jose Barracuda",
       "anahtar": "2026-12-20|bakersfield condors|san jose barracuda",
-      "oranlar": null
-    },
-    {
-      "id": 1066871253,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Charlotte Checkers",
-      "deplasman": "Springfield Thunderbirds",
-      "anahtar": "2026-12-20|charlotte checkers|springfield thunderbirds",
       "oranlar": null
     },
     {
@@ -1129,15 +1102,6 @@
       "oranlar": null
     },
     {
-      "id": 1065770424,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "E. Oilers",
-      "deplasman": "Utah Hockey Club",
-      "anahtar": "2026-12-19|e oilers|utah hockey club",
-      "oranlar": null
-    },
-    {
       "id": 1067503979,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:00",
@@ -1156,7 +1120,7 @@
       "oranlar": null
     },
     {
-      "id": 1065083655,
+      "id": 1068100438,
       "tarih_tr": "2026-12-20",
       "saat_tr": "11:00",
       "ev_sahibi": "Adelaide Utd",
@@ -1831,16 +1795,7 @@
       "oranlar": null
     },
     {
-      "id": 1066979605,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Arouca",
-      "deplasman": "Casa Pia",
-      "anahtar": "2026-12-19|arouca|casa pia",
-      "oranlar": null
-    },
-    {
-      "id": 1066074073,
+      "id": 1068030178,
       "tarih_tr": "2026-12-20",
       "saat_tr": "23:30",
       "ev_sahibi": "Santa Clara",
@@ -1858,7 +1813,7 @@
       "oranlar": null
     },
     {
-      "id": 1065260931,
+      "id": 1068027643,
       "tarih_tr": "2026-12-21",
       "saat_tr": "23:45",
       "ev_sahibi": "Famalicao",
@@ -1984,7 +1939,7 @@
       "oranlar": null
     },
     {
-      "id": 1064910353,
+      "id": 1068031388,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:00",
       "ev_sahibi": "Spartans (K)",
@@ -2047,7 +2002,7 @@
       "oranlar": null
     },
     {
-      "id": 1067603429,
+      "id": 1068008978,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:00",
       "ev_sahibi": "Albacete",
@@ -2065,7 +2020,7 @@
       "oranlar": null
     },
     {
-      "id": 1065636107,
+      "id": 1068018930,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:30",
       "ev_sahibi": "S. Gijon",
@@ -2074,7 +2029,7 @@
       "oranlar": null
     },
     {
-      "id": 1065449448,
+      "id": 1068013436,
       "tarih_tr": "2026-12-20",
       "saat_tr": "18:15",
       "ev_sahibi": "Tenerife",
@@ -2083,7 +2038,7 @@
       "oranlar": null
     },
     {
-      "id": 1067005641,
+      "id": 1068022070,
       "tarih_tr": "2026-12-20",
       "saat_tr": "23:00",
       "ev_sahibi": "Castellon",
@@ -2092,7 +2047,7 @@
       "oranlar": null
     },
     {
-      "id": 1065636120,
+      "id": 1068015700,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:30",
       "ev_sahibi": "Andorra",
@@ -2650,7 +2605,7 @@
       "oranlar": null
     },
     {
-      "id": 1067801122,
+      "id": 1068023402,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:30",
       "ev_sahibi": "Getafe",
@@ -2695,7 +2650,7 @@
       "oranlar": null
     },
     {
-      "id": 1067166940,
+      "id": 1068008171,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:00",
       "ev_sahibi": "Vallecano",
@@ -2893,7 +2848,7 @@
       "oranlar": null
     },
     {
-      "id": 1067344934,
+      "id": 1068075284,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:00",
       "ev_sahibi": "Gladiators Trier",
@@ -2947,7 +2902,7 @@
       "oranlar": null
     },
     {
-      "id": 1067435727,
+      "id": 1068100887,
       "tarih_tr": "2026-12-20",
       "saat_tr": "14:00",
       "ev_sahibi": "Obradoiro",
@@ -3397,7 +3352,7 @@
       "oranlar": null
     },
     {
-      "id": 1063738595,
+      "id": 1068082244,
       "tarih_tr": "2026-12-20",
       "saat_tr": "21:00",
       "ev_sahibi": "New York Giants",
@@ -3415,7 +3370,7 @@
       "oranlar": null
     },
     {
-      "id": 1063738657,
+      "id": 1068080713,
       "tarih_tr": "2026-12-20",
       "saat_tr": "21:00",
       "ev_sahibi": "Pittsburgh Steelers",
@@ -3424,7 +3379,7 @@
       "oranlar": null
     },
     {
-      "id": 1066470375,
+      "id": 1068075760,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:20",
       "ev_sahibi": "Buffalo Bills",
@@ -3442,7 +3397,7 @@
       "oranlar": null
     },
     {
-      "id": 1067943153,
+      "id": 1068075281,
       "tarih_tr": "2026-12-20",
       "saat_tr": "21:00",
       "ev_sahibi": "Green Bay Packers",
@@ -3469,7 +3424,7 @@
       "oranlar": null
     },
     {
-      "id": 1065686599,
+      "id": 1068049286,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "Philadelphia Eagles",
@@ -3577,7 +3532,7 @@
       "oranlar": null
     },
     {
-      "id": 1067947239,
+      "id": 1068057887,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:30",
       "ev_sahibi": "Lattes Montp (K)",
@@ -3613,7 +3568,7 @@
       "oranlar": null
     },
     {
-      "id": 1067507237,
+      "id": 1068049746,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:30",
       "ev_sahibi": "Landerneau B. (K)",
@@ -3631,9 +3586,9 @@
       "oranlar": null
     },
     {
-      "id": 1067989657,
+      "id": 1068093342,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "18:40",
+      "saat_tr": "18:30",
       "ev_sahibi": "Asvel Vil.",
       "deplasman": "Nanterre 92",
       "anahtar": "2026-12-20|asvel vil|nanterre 92",
@@ -3658,7 +3613,7 @@
       "oranlar": null
     },
     {
-      "id": 1066324902,
+      "id": 1068101098,
       "tarih_tr": "2026-12-20",
       "saat_tr": "14:00",
       "ev_sahibi": "Aek",
@@ -3676,7 +3631,7 @@
       "oranlar": null
     },
     {
-      "id": 1065636998,
+      "id": 1068100925,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:00",
       "ev_sahibi": "Avtodor Sara",
@@ -3847,6 +3802,15 @@
       "oranlar": null
     },
     {
+      "id": 1068063524,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "20:00",
+      "ev_sahibi": "Chiusi",
+      "deplasman": "Psa Napoli Est",
+      "anahtar": "2026-12-20|chiusi|psa napoli est",
+      "oranlar": null
+    },
+    {
       "id": 1066904634,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:00",
@@ -3874,7 +3838,7 @@
       "oranlar": null
     },
     {
-      "id": 1065652183,
+      "id": 1068042793,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:00",
       "ev_sahibi": "Panthers Roseto (K)",
@@ -3955,7 +3919,7 @@
       "oranlar": null
     },
     {
-      "id": 1067553304,
+      "id": 1068070763,
       "tarih_tr": "2026-12-20",
       "saat_tr": "14:00",
       "ev_sahibi": "Maxima Roma",
@@ -3973,7 +3937,7 @@
       "oranlar": null
     },
     {
-      "id": 1067182539,
+      "id": 1068063165,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:00",
       "ev_sahibi": "Treviso",
@@ -4018,7 +3982,7 @@
       "oranlar": null
     },
     {
-      "id": 1067048287,
+      "id": 1068026915,
       "tarih_tr": "2026-12-20",
       "saat_tr": "08:05",
       "ev_sahibi": "Yamagata Wyverns",
@@ -4072,7 +4036,7 @@
       "oranlar": null
     },
     {
-      "id": 1067508223,
+      "id": 1068100914,
       "tarih_tr": "2026-12-20",
       "saat_tr": "08:05",
       "ev_sahibi": "Hiroshima Dr.",
@@ -4081,7 +4045,7 @@
       "oranlar": null
     },
     {
-      "id": 1067562112,
+      "id": 1068050053,
       "tarih_tr": "2026-12-20",
       "saat_tr": "09:05",
       "ev_sahibi": "Alvark Tokyo",
@@ -4117,7 +4081,7 @@
       "oranlar": null
     },
     {
-      "id": 1067665994,
+      "id": 1068100916,
       "tarih_tr": "2026-12-20",
       "saat_tr": "08:05",
       "ev_sahibi": "Saga Ballooners",
@@ -4135,7 +4099,7 @@
       "oranlar": null
     },
     {
-      "id": 1067562185,
+      "id": 1068012275,
       "tarih_tr": "2026-12-20",
       "saat_tr": "09:05",
       "ev_sahibi": "Gunma Crane",
@@ -4144,7 +4108,7 @@
       "oranlar": null
     },
     {
-      "id": 1067988828,
+      "id": 1068026922,
       "tarih_tr": "2026-12-20",
       "saat_tr": "06:05",
       "ev_sahibi": "Osaka Evessa",
@@ -4261,57 +4225,12 @@
       "oranlar": null
     },
     {
-      "id": 1067035826,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Elizabeth City Vikings",
-      "deplasman": "Winston Salem St. R.",
-      "anahtar": "2026-12-20|elizabeth city vikings|winston salem st r",
-      "oranlar": null
-    },
-    {
-      "id": 1067016768,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Albany St. G. R.",
-      "deplasman": "Benedict Tigers",
-      "anahtar": "2026-12-20|albany st g r|benedict tigers",
-      "oranlar": null
-    },
-    {
-      "id": 1067350319,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "C. F. Knights",
-      "deplasman": "Virginia Tech Hokies",
-      "anahtar": "2026-12-20|c f knights|virginia tech hokies",
-      "oranlar": null
-    },
-    {
-      "id": 1067057468,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Purdue Northwest Pride",
-      "deplasman": "Upper Iowa Peacocks",
-      "anahtar": "2026-12-20|purdue northwest pride|upper iowa peacocks",
-      "oranlar": null
-    },
-    {
       "id": 1067245134,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:00",
       "ev_sahibi": "Portland Pilots",
       "deplasman": "Wyoming Cowboys",
       "anahtar": "2026-12-20|portland pilots|wyoming cowboys",
-      "oranlar": null
-    },
-    {
-      "id": 1067097549,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Washburn Ichabods",
-      "deplasman": "Arkansas Fort S. L.",
-      "anahtar": "2026-12-20|washburn ichabods|arkansas fort s l",
       "oranlar": null
     },
     {
@@ -4324,24 +4243,6 @@
       "oranlar": null
     },
     {
-      "id": 1067562125,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Louisiana Tech Bulldogs",
-      "deplasman": "Appalachian St. M.",
-      "anahtar": "2026-12-20|louisiana tech bulldogs|appalachian st m",
-      "oranlar": null
-    },
-    {
-      "id": 1067097545,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Tuskegee G. T.",
-      "deplasman": "Edward Waters Tigers",
-      "anahtar": "2026-12-20|tuskegee g t|edward waters tigers",
-      "oranlar": null
-    },
-    {
       "id": 1067095318,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:00",
@@ -4351,48 +4252,12 @@
       "oranlar": null
     },
     {
-      "id": 1067035828,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Emory And Henry Wasps",
-      "deplasman": "Catawba Ind",
-      "anahtar": "2026-12-20|emory and henry wasps|catawba ind",
-      "oranlar": null
-    },
-    {
-      "id": 1067288870,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "N. Alabama Lions",
-      "deplasman": "Queens Uni",
-      "anahtar": "2026-12-20|n alabama lions|queens uni",
-      "oranlar": null
-    },
-    {
-      "id": 1067097547,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Valdosta State Blazers",
-      "deplasman": "U. TN Bulldogs",
-      "anahtar": "2026-12-20|valdosta state blazers|u tn bulldogs",
-      "oranlar": null
-    },
-    {
-      "id": 1067213131,
+      "id": 1068008094,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:30",
       "ev_sahibi": "Tulsa Golden Hurricane",
       "deplasman": "Utah State Aggies",
       "anahtar": "2026-12-20|tulsa golden hurricane|utah state aggies",
-      "oranlar": null
-    },
-    {
-      "id": 1067097557,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Minot State Beavers",
-      "deplasman": "Bemidji St. Beavers",
-      "anahtar": "2026-12-20|minot state beavers|bemidji st beavers",
       "oranlar": null
     },
     {
@@ -4402,15 +4267,6 @@
       "ev_sahibi": "Loyola Marymount Lions",
       "deplasman": "Cal State Bakersfield",
       "anahtar": "2026-12-20|loyola marymount lions|cal state bakersfield",
-      "oranlar": null
-    },
-    {
-      "id": 1067035832,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Johnson C S. G. B.",
-      "deplasman": "Livingstone Blue Bears",
-      "anahtar": "2026-12-20|johnson c s g b|livingstone blue bears",
       "oranlar": null
     },
     {
@@ -4441,15 +4297,6 @@
       "oranlar": null
     },
     {
-      "id": 1067413690,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Furman Paladins",
-      "deplasman": "Western C. Catamounts",
-      "anahtar": "2026-12-20|furman paladins|western c catamounts",
-      "oranlar": null
-    },
-    {
       "id": 1067109670,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
@@ -4477,33 +4324,6 @@
       "oranlar": null
     },
     {
-      "id": 1067097536,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "ST Marys Texas Rattler",
-      "deplasman": "N. M. Highlands Cowboys",
-      "anahtar": "2026-12-20|st marys texas rattler|n m highlands cowboys",
-      "oranlar": null
-    },
-    {
-      "id": 1066907723,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Auburn Tigers",
-      "deplasman": "Wisconsin Badgers",
-      "anahtar": "2026-12-20|auburn tigers|wisconsin badgers",
-      "oranlar": null
-    },
-    {
-      "id": 1067491659,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Tennessee State Tigers",
-      "deplasman": "Alabama A&M B.",
-      "anahtar": "2026-12-20|tennessee state tigers|alabama a m b",
-      "oranlar": null
-    },
-    {
       "id": 1067306006,
       "tarih_tr": "2026-12-20",
       "saat_tr": "03:00",
@@ -4513,25 +4333,7 @@
       "oranlar": null
     },
     {
-      "id": 1067097541,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Shorter Hawks",
-      "deplasman": "Converse Valkyries",
-      "anahtar": "2026-12-20|shorter hawks|converse valkyries",
-      "oranlar": null
-    },
-    {
-      "id": 1067115985,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:33",
-      "ev_sahibi": "Troy Trojans",
-      "deplasman": "C. Carolina Chanticleers",
-      "anahtar": "2026-12-20|troy trojans|c carolina chanticleers",
-      "oranlar": null
-    },
-    {
-      "id": 1067750977,
+      "id": 1068100917,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "Horned Frogs",
@@ -4549,21 +4351,12 @@
       "oranlar": null
     },
     {
-      "id": 1067354349,
+      "id": 1068090177,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "Incarnate Word C.",
       "deplasman": "Nicholls St. Colonels",
       "anahtar": "2026-12-20|incarnate word c|nicholls st colonels",
-      "oranlar": null
-    },
-    {
-      "id": 1067377591,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "S. Methodist Mustangs",
-      "deplasman": "UNLV Runnin Rebels",
-      "anahtar": "2026-12-19|s methodist mustangs|unlv runnin rebels",
       "oranlar": null
     },
     {
@@ -4573,24 +4366,6 @@
       "ev_sahibi": "Cincinnati Bearcats",
       "deplasman": "Clemson Tigers",
       "anahtar": "2026-12-20|cincinnati bearcats|clemson tigers",
-      "oranlar": null
-    },
-    {
-      "id": 1067097538,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Shaw Bears",
-      "deplasman": "Bluefield State B. B.",
-      "anahtar": "2026-12-20|shaw bears|bluefield state b b",
-      "oranlar": null
-    },
-    {
-      "id": 1067976899,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Towson Tigers",
-      "deplasman": "George Mason Patriots",
-      "anahtar": "2026-12-19|towson tigers|george mason patriots",
       "oranlar": null
     },
     {
@@ -4639,15 +4414,6 @@
       "oranlar": null
     },
     {
-      "id": 1067097543,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Texas AM K. J.",
-      "deplasman": "F. Lewis Skyhawks",
-      "anahtar": "2026-12-20|texas am k j|f lewis skyhawks",
-      "oranlar": null
-    },
-    {
       "id": 1067148063,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
@@ -4657,16 +4423,7 @@
       "oranlar": null
     },
     {
-      "id": 1067035834,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Lincoln Memorial Railsplitters",
-      "deplasman": "Anderson Trojans",
-      "anahtar": "2026-12-20|lincoln memorial railsplitters|anderson trojans",
-      "oranlar": null
-    },
-    {
-      "id": 1067687856,
+      "id": 1068057890,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "Samford Bulldogs",
@@ -4675,34 +4432,7 @@
       "oranlar": null
     },
     {
-      "id": 1067413795,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "East Tennessee St. B.",
-      "deplasman": "N. C. Greensboro Spartans",
-      "anahtar": "2026-12-20|east tennessee st b|n c greensboro spartans",
-      "oranlar": null
-    },
-    {
-      "id": 1067016770,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "C. St. Marauders",
-      "deplasman": "Morehouse Maroon Tigers",
-      "anahtar": "2026-12-20|c st marauders|morehouse maroon tigers",
-      "oranlar": null
-    },
-    {
-      "id": 1067035824,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Claflin Panthers",
-      "deplasman": "Fayetteville St. B.",
-      "anahtar": "2026-12-20|claflin panthers|fayetteville st b",
-      "oranlar": null
-    },
-    {
-      "id": 1067497264,
+      "id": 1068063167,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "L.Bisons",
@@ -4717,15 +4447,6 @@
       "ev_sahibi": "Texas Rio G. V. V.",
       "deplasman": "SFA Lumberjacks",
       "anahtar": "2026-12-20|texas rio g v v|sfa lumberjacks",
-      "oranlar": null
-    },
-    {
-      "id": 1067097555,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "C. Mines Orediggers",
-      "deplasman": "Simon Fraser Clan",
-      "anahtar": "2026-12-20|c mines orediggers|simon fraser clan",
       "oranlar": null
     },
     {
@@ -4747,66 +4468,21 @@
       "oranlar": null
     },
     {
-      "id": 1067097551,
+      "id": 1068027525,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "West Lib St",
-      "deplasman": "Nova South",
-      "anahtar": "2026-12-20|west lib st|nova south",
+      "saat_tr": "21:00",
+      "ev_sahibi": "Florida State Seminoles",
+      "deplasman": "Houston Cougars",
+      "anahtar": "2026-12-20|florida state seminoles|houston cougars",
       "oranlar": null
     },
     {
-      "id": 1067190265,
+      "id": 1068031397,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Fresno St Bulldogs",
-      "deplasman": "Sac. St. Hornets",
-      "anahtar": "2026-12-20|fresno st bulldogs|sac st hornets",
-      "oranlar": null
-    },
-    {
-      "id": 1067496609,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "N. C. Asheville Bulldogs",
-      "deplasman": "Morehead St Eagles",
-      "anahtar": "2026-12-20|n c asheville bulldogs|morehead st eagles",
-      "oranlar": null
-    },
-    {
-      "id": 1067954551,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Drexel Dragons",
-      "deplasman": "A. Great Danes",
-      "anahtar": "2026-12-20|drexel dragons|a great danes",
-      "oranlar": null
-    },
-    {
-      "id": 1067430170,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "USC Trojans",
-      "deplasman": "Jacksonville Dolphins",
-      "anahtar": "2026-12-20|usc trojans|jacksonville dolphins",
-      "oranlar": null
-    },
-    {
-      "id": 1067035830,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Ferrum Panthers",
-      "deplasman": "Francis Marion Patriots",
-      "anahtar": "2026-12-20|ferrum panthers|francis marion patriots",
-      "oranlar": null
-    },
-    {
-      "id": 1067097553,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Western New Mexico Mustangs",
-      "deplasman": "C. Christian Cougars",
-      "anahtar": "2026-12-20|western new mexico mustangs|c christian cougars",
+      "saat_tr": "21:00",
+      "ev_sahibi": "Oklahoma State C.",
+      "deplasman": "N. Wildcats",
+      "anahtar": "2026-12-20|oklahoma state c|n wildcats",
       "oranlar": null
     },
     {
@@ -4819,66 +4495,12 @@
       "oranlar": null
     },
     {
-      "id": 1067045010,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "NC Pembroke Braves",
-      "deplasman": "Barton Bulldogs",
-      "anahtar": "2026-12-20|nc pembroke braves|barton bulldogs",
-      "oranlar": null
-    },
-    {
-      "id": 1067035838,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Miles Golden Bears",
-      "deplasman": "Savannah State Tigers",
-      "anahtar": "2026-12-20|miles golden bears|savannah state tigers",
-      "oranlar": null
-    },
-    {
-      "id": 1067097559,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Pittsburg State Gorillas",
-      "deplasman": "Missouri Sou",
-      "anahtar": "2026-12-20|pittsburg state gorillas|missouri sou",
-      "oranlar": null
-    },
-    {
-      "id": 1066930440,
+      "id": 1068053419,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:00",
       "ev_sahibi": "Michigan State Spartans",
       "deplasman": "Gonzaga Bulldogs",
       "anahtar": "2026-12-20|michigan state spartans|gonzaga bulldogs",
-      "oranlar": null
-    },
-    {
-      "id": 1067760504,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "UCLA Bruins",
-      "deplasman": "Quinnipiac Bobcats",
-      "anahtar": "2026-12-20|ucla bruins|quinnipiac bobcats",
-      "oranlar": null
-    },
-    {
-      "id": 1067176831,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Houston Baptist H.",
-      "deplasman": "N. O. Privateers",
-      "anahtar": "2026-12-20|houston baptist h|n o privateers",
-      "oranlar": null
-    },
-    {
-      "id": 1067287693,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Northwestern St. Demons",
-      "deplasman": "McNeese State",
-      "anahtar": "2026-12-20|northwestern st demons|mcneese state",
       "oranlar": null
     },
     {
@@ -4891,39 +4513,12 @@
       "oranlar": null
     },
     {
-      "id": 1067292481,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Texas A&M Corpus C. I.",
-      "deplasman": "Lamar Cardinals",
-      "anahtar": "2026-12-20|texas a m corpus c i|lamar cardinals",
-      "oranlar": null
-    },
-    {
       "id": 1067345056,
       "tarih_tr": "2026-12-20",
       "saat_tr": "02:00",
       "ev_sahibi": "George Washington Colonials",
       "deplasman": "San Francisco Dons",
       "anahtar": "2026-12-20|george washington colonials|san francisco dons",
-      "oranlar": null
-    },
-    {
-      "id": 1067887248,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:45",
-      "ev_sahibi": "Wake Forest D. D.",
-      "deplasman": "West Virginia M.",
-      "anahtar": "2026-12-19|wake forest d d|west virginia m",
-      "oranlar": null
-    },
-    {
-      "id": 1067035836,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Lincoln PA Lions",
-      "deplasman": "Virginia St",
-      "anahtar": "2026-12-20|lincoln pa lions|virginia st",
       "oranlar": null
     },
     {
@@ -4936,7 +4531,7 @@
       "oranlar": null
     },
     {
-      "id": 1067686140,
+      "id": 1068093688,
       "tarih_tr": "2026-12-20",
       "saat_tr": "06:00",
       "ev_sahibi": "San Diego State Aztecs",
@@ -4972,24 +4567,6 @@
       "oranlar": null
     },
     {
-      "id": 1067493165,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Louisiana Lafayette R. C.",
-      "deplasman": "Marshall Thundering H.",
-      "anahtar": "2026-12-20|louisiana lafayette r c|marshall thundering h",
-      "oranlar": null
-    },
-    {
-      "id": 1067016772,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Chowan Hawks",
-      "deplasman": "M. Olive Trojans",
-      "anahtar": "2026-12-20|chowan hawks|m olive trojans",
-      "oranlar": null
-    },
-    {
       "id": 1067865759,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:00",
@@ -5008,7 +4585,7 @@
       "oranlar": null
     },
     {
-      "id": 1067517746,
+      "id": 1068075283,
       "tarih_tr": "2026-12-20",
       "saat_tr": "02:00",
       "ev_sahibi": "Charlotte",
@@ -5026,7 +4603,7 @@
       "oranlar": null
     },
     {
-      "id": 1067419601,
+      "id": 1068057886,
       "tarih_tr": "2026-12-20",
       "saat_tr": "19:00",
       "ev_sahibi": "Rote Raben Vilsbiburg (K)",
@@ -5287,7 +4864,7 @@
       "oranlar": null
     },
     {
-      "id": 1067661666,
+      "id": 1068093598,
       "tarih_tr": "2026-12-20",
       "saat_tr": "08:00",
       "ev_sahibi": "Daejeon Bluefangs",
@@ -5386,7 +4963,7 @@
       "oranlar": null
     },
     {
-      "id": 1067188364,
+      "id": 1068057888,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:00",
       "ev_sahibi": "Budowlani Lodz (K)",
@@ -5422,7 +4999,7 @@
       "oranlar": null
     },
     {
-      "id": 1066659731,
+      "id": 1068076361,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:15",
       "ev_sahibi": "Lunds Vk (K)",
@@ -5467,7 +5044,7 @@
       "oranlar": null
     },
     {
-      "id": 1067218853,
+      "id": 1068051501,
       "tarih_tr": "2026-12-20",
       "saat_tr": "13:00",
       "ev_sahibi": "Beşiktaş (K)",
@@ -5908,7 +5485,7 @@
       "oranlar": null
     },
     {
-      "id": 1067296262,
+      "id": 1068012130,
       "tarih_tr": "2026-12-20",
       "saat_tr": "07:05",
       "ev_sahibi": "Voreas Hokkaido",
@@ -5962,7 +5539,7 @@
       "oranlar": null
     },
     {
-      "id": 1067792286,
+      "id": 1068100175,
       "tarih_tr": "2026-12-20",
       "saat_tr": "07:05",
       "ev_sahibi": "Airybees (K)",
@@ -6034,7 +5611,7 @@
       "oranlar": null
     },
     {
-      "id": 1067660750,
+      "id": 1068100919,
       "tarih_tr": "2026-12-20",
       "saat_tr": "14:35",
       "ev_sahibi": "Tianjin P.",
@@ -6061,7 +5638,7 @@
       "oranlar": null
     },
     {
-      "id": 1067562385,
+      "id": 1068080717,
       "tarih_tr": "2026-12-20",
       "saat_tr": "14:35",
       "ev_sahibi": "Shanghai S.",
@@ -6103,15 +5680,6 @@
       "ev_sahibi": "Pinheiros (K)",
       "deplasman": "Unilife Maringa (K)",
       "anahtar": "2026-12-20|pinheiros k|unilife maringa k",
-      "oranlar": null
-    },
-    {
-      "id": 1067687782,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Abel Moda Brusque (K)",
-      "deplasman": "Sesc RJ Flamengo (K)",
-      "anahtar": "2026-12-20|abel moda brusque k|sesc rj flamengo k",
       "oranlar": null
     },
     {
@@ -6223,7 +5791,7 @@
       "oranlar": null
     },
     {
-      "id": 1066190077,
+      "id": 1068087124,
       "tarih_tr": "2026-12-21",
       "saat_tr": "21:00",
       "ev_sahibi": "R. Mighty Bulls",
@@ -6421,7 +5989,7 @@
       "oranlar": null
     },
     {
-      "id": 1067807117,
+      "id": 1068001763,
       "tarih_tr": "2026-12-21",
       "saat_tr": "19:30",
       "ev_sahibi": "Vaasan Sport",
@@ -6466,7 +6034,7 @@
       "oranlar": null
     },
     {
-      "id": 1066653200,
+      "id": 1068009782,
       "tarih_tr": "2026-12-21",
       "saat_tr": "03:00",
       "ev_sahibi": "Regatas Corrientes",
@@ -6490,6 +6058,15 @@
       "ev_sahibi": "GTK Gliwice",
       "deplasman": "Anwil Wlocl.",
       "anahtar": "2026-12-21|gtk gliwice|anwil wlocl",
+      "oranlar": null
+    },
+    {
+      "id": 1068027530,
+      "tarih_tr": "2026-12-21",
+      "saat_tr": "03:30",
+      "ev_sahibi": "Missouri Tigers",
+      "deplasman": "Illinois Fighting Illini",
+      "anahtar": "2026-12-21|missouri tigers|illinois fighting illini",
       "oranlar": null
     },
     {
@@ -6673,7 +6250,7 @@
       "oranlar": null
     },
     {
-      "id": 1063746724,
+      "id": 1068090582,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:45",
       "ev_sahibi": "Castanet US",
@@ -6808,7 +6385,7 @@
       "oranlar": null
     },
     {
-      "id": 1067281331,
+      "id": 1068043758,
       "tarih_tr": "2026-12-20",
       "saat_tr": "08:05",
       "ev_sahibi": "Kagawa F. A.",
@@ -6898,7 +6475,7 @@
       "oranlar": null
     },
     {
-      "id": 1067793697,
+      "id": 1068043585,
       "tarih_tr": "2026-12-20",
       "saat_tr": "18:30",
       "ev_sahibi": "AL Rayyan",
@@ -6943,21 +6520,12 @@
       "oranlar": null
     },
     {
-      "id": 1067865761,
+      "id": 1068085098,
       "tarih_tr": "2026-12-20",
       "saat_tr": "03:30",
       "ev_sahibi": "Miami Hurricanes",
       "deplasman": "T. T. Red Raiders",
       "anahtar": "2026-12-20|miami hurricanes|t t red raiders",
-      "oranlar": null
-    },
-    {
-      "id": 1066116839,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Texas Longhorns",
-      "deplasman": "Boise State Broncos",
-      "anahtar": "2026-12-19|texas longhorns|boise state broncos",
       "oranlar": null
     },
     {
@@ -7024,21 +6592,12 @@
       "oranlar": null
     },
     {
-      "id": 1067230041,
+      "id": 1068044611,
       "tarih_tr": "2026-12-20",
       "saat_tr": "19:30",
       "ev_sahibi": "Swan Gmunden",
       "deplasman": "Klosterneubu",
       "anahtar": "2026-12-20|swan gmunden|klosterneubu",
-      "oranlar": null
-    },
-    {
-      "id": 1066953332,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Dep. Madryn",
-      "deplasman": "Colon",
-      "anahtar": "2026-12-19|dep madryn|colon",
       "oranlar": null
     },
     {
@@ -7051,7 +6610,7 @@
       "oranlar": null
     },
     {
-      "id": 1064779824,
+      "id": 1068063168,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:15",
       "ev_sahibi": "CS Larranaga",
@@ -7060,7 +6619,7 @@
       "oranlar": null
     },
     {
-      "id": 1067709754,
+      "id": 1068043588,
       "tarih_tr": "2026-12-20",
       "saat_tr": "03:30",
       "ev_sahibi": "Club Un. At",
@@ -7069,7 +6628,7 @@
       "oranlar": null
     },
     {
-      "id": 1067419957,
+      "id": 1068035149,
       "tarih_tr": "2026-12-20",
       "saat_tr": "18:00",
       "ev_sahibi": "Heart of Lions",
@@ -7204,21 +6763,12 @@
       "oranlar": null
     },
     {
-      "id": 1067983007,
+      "id": 1068050054,
       "tarih_tr": "2026-12-20",
       "saat_tr": "17:30",
       "ev_sahibi": "E. Alexandrova",
       "deplasman": "J. Garland",
       "anahtar": "2026-12-20|e alexandrova|j garland",
-      "oranlar": null
-    },
-    {
-      "id": 1067972037,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "F. Aguilar Cardozo/J. Aguilar Cardozo",
-      "deplasman": "T. Cigarran/S. de la Fuente",
-      "anahtar": "2026-12-19|f aguilar cardozo j aguilar cardozo|t cigarran s de la fuente",
       "oranlar": null
     },
     {
@@ -7240,7 +6790,7 @@
       "oranlar": null
     },
     {
-      "id": 1067562109,
+      "id": 1068044387,
       "tarih_tr": "2026-12-20",
       "saat_tr": "19:00",
       "ev_sahibi": "Kapfenberg",
@@ -7249,21 +6799,12 @@
       "oranlar": null
     },
     {
-      "id": 1067701567,
+      "id": 1068100920,
       "tarih_tr": "2026-12-20",
       "saat_tr": "04:00",
       "ev_sahibi": "Montana State Bobcats",
       "deplasman": "Stephen F. Austin Lumberjacks",
       "anahtar": "2026-12-20|montana state bobcats|stephen f austin lumberjacks",
-      "oranlar": null
-    },
-    {
-      "id": 1067229919,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Ferris State Bulldogs",
-      "deplasman": "Harding Bisons",
-      "anahtar": "2026-12-20|ferris state bulldogs|harding bisons",
       "oranlar": null
     },
     {
@@ -7276,21 +6817,30 @@
       "oranlar": null
     },
     {
-      "id": 1067989059,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "S. D. State Jackrabbits",
-      "deplasman": "South Dakota Coyotes",
-      "anahtar": "2026-12-20|s d state jackrabbits|south dakota coyotes",
-      "oranlar": null
-    },
-    {
       "id": 1067849100,
       "tarih_tr": "2026-12-20",
       "saat_tr": "16:00",
       "ev_sahibi": "A. Kucmov/A. Laboutkova",
       "deplasman": "M. Brooks/L. Salden",
       "anahtar": "2026-12-20|a kucmov a laboutkova|m brooks l salden",
+      "oranlar": null
+    },
+    {
+      "id": 1068063521,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "17:00",
+      "ev_sahibi": "R. Batalla",
+      "deplasman": "N. Kicker",
+      "anahtar": "2026-12-20|r batalla|n kicker",
+      "oranlar": null
+    },
+    {
+      "id": 1068043759,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "19:00",
+      "ev_sahibi": "M. de Carvalho Cardoso Alves",
+      "deplasman": "J. Ficovich",
+      "anahtar": "2026-12-20|m de carvalho cardoso alves|j ficovich",
       "oranlar": null
     },
     {
@@ -7303,7 +6853,7 @@
       "oranlar": null
     },
     {
-      "id": 1066698115,
+      "id": 1068047860,
       "tarih_tr": "2026-12-20",
       "saat_tr": "03:00",
       "ev_sahibi": "CD Olimpia",
@@ -7330,7 +6880,7 @@
       "oranlar": null
     },
     {
-      "id": 1067419959,
+      "id": 1068083719,
       "tarih_tr": "2026-12-20",
       "saat_tr": "18:00",
       "ev_sahibi": "Medeama SC",
@@ -7366,7 +6916,7 @@
       "oranlar": null
     },
     {
-      "id": 1067031018,
+      "id": 1068023414,
       "tarih_tr": "2026-12-20",
       "saat_tr": "20:00",
       "ev_sahibi": "Fransa (K)",
@@ -7411,51 +6961,6 @@
       "oranlar": null
     },
     {
-      "id": 1067746031,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:10",
-      "ev_sahibi": "Boris Atangana",
-      "deplasman": "Bryan Battle",
-      "anahtar": "2026-12-20|boris atangana|bryan battle",
-      "oranlar": null
-    },
-    {
-      "id": 1066140264,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Pawel Pawlak",
-      "deplasman": "Piotr Kuberski",
-      "anahtar": "2026-12-20|pawel pawlak|piotr kuberski",
-      "oranlar": null
-    },
-    {
-      "id": 1063835001,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:20",
-      "ev_sahibi": "Taylor Lapilus",
-      "deplasman": "Mitchell McKee",
-      "anahtar": "2026-12-20|taylor lapilus|mitchell mckee",
-      "oranlar": null
-    },
-    {
-      "id": 1066148871,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:40",
-      "ev_sahibi": "Patryk Kaczmarczyk",
-      "deplasman": "Josef Stummer",
-      "anahtar": "2026-12-19|patryk kaczmarczyk|josef stummer",
-      "oranlar": null
-    },
-    {
-      "id": 1067743834,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:50",
-      "ev_sahibi": "Abdoul Abdouraguimov",
-      "deplasman": "Andreeas Binder",
-      "anahtar": "2026-12-19|abdoul abdouraguimov|andreeas binder",
-      "oranlar": null
-    },
-    {
       "id": 1064020020,
       "tarih_tr": "2026-12-20",
       "saat_tr": "23:00",
@@ -7465,156 +6970,156 @@
       "oranlar": null
     },
     {
-      "id": 1067958365,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:40",
+      "id": 1068075693,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:10",
       "ev_sahibi": "Cleveland Cavaliers (Amsterdam)",
+      "deplasman": "Dallas Mavericks (Dublin)",
+      "anahtar": "2026-12-20|cleveland cavaliers amsterdam|dallas mavericks dublin",
+      "oranlar": null
+    },
+    {
+      "id": 1068075692,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:05",
+      "ev_sahibi": "Miami Heat (Saopaulo)",
       "deplasman": "Milwaukee Bucks (Athens)",
-      "anahtar": "2026-12-19|cleveland cavaliers amsterdam|milwaukee bucks athens",
+      "anahtar": "2026-12-20|miami heat saopaulo|milwaukee bucks athens",
       "oranlar": null
     },
     {
-      "id": 1067988777,
+      "id": 1068101008,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:05",
-      "ev_sahibi": "Los Angeles Lakers (Shanghai)",
-      "deplasman": "Cleveland Cavaliers (Amsterdam)",
-      "anahtar": "2026-12-20|los angeles lakers shanghai|cleveland cavaliers amsterdam",
+      "saat_tr": "01:40",
+      "ev_sahibi": "Golden State Warriors (Medellin)",
+      "deplasman": "Milwaukee Bucks (Sevilla)",
+      "anahtar": "2026-12-20|golden state warriors medellin|milwaukee bucks sevilla",
       "oranlar": null
     },
     {
-      "id": 1067958356,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:35",
-      "ev_sahibi": "Los Angeles Lakers (Shanghai)",
-      "deplasman": "Miami Heat (Saopaulo)",
-      "anahtar": "2026-12-19|los angeles lakers shanghai|miami heat saopaulo",
-      "oranlar": null
-    },
-    {
-      "id": 1067988778,
+      "id": 1068101009,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:10",
-      "ev_sahibi": "Dallas Mavericks (Dublin)",
-      "deplasman": "Milwaukee Bucks (Athens)",
-      "anahtar": "2026-12-20|dallas mavericks dublin|milwaukee bucks athens",
+      "saat_tr": "01:40",
+      "ev_sahibi": "Milwaukee Bucks (Athens)",
+      "deplasman": "Los Angeles Lakers (Shanghai)",
+      "anahtar": "2026-12-20|milwaukee bucks athens|los angeles lakers shanghai",
       "oranlar": null
     },
     {
-      "id": 1067958455,
+      "id": 1068101006,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "RB Leipzig (Delpiero)",
-      "deplasman": "FC Porto (Professor)",
-      "anahtar": "2026-12-20|rb leipzig delpiero|porto professor",
+      "saat_tr": "01:35",
+      "ev_sahibi": "Denver Nuggets (Bangkok)",
+      "deplasman": "Houston Rockets (Roma)",
+      "anahtar": "2026-12-20|denver nuggets bangkok|houston rockets roma",
       "oranlar": null
     },
     {
-      "id": 1067958432,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:45",
-      "ev_sahibi": "RB Leipzig (Delpiero)",
-      "deplasman": "Manchester United FC (Amado)",
-      "anahtar": "2026-12-19|rb leipzig delpiero|manchester united amado",
-      "oranlar": null
-    },
-    {
-      "id": 1067988784,
+      "id": 1068075687,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:15",
+      "saat_tr": "01:05",
+      "ev_sahibi": "Golden State Warriors (Medellin)",
+      "deplasman": "Houston Rockets (Roma)",
+      "anahtar": "2026-12-20|golden state warriors medellin|houston rockets roma",
+      "oranlar": null
+    },
+    {
+      "id": 1068101007,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:35",
+      "ev_sahibi": "Miami Heat (Saopaulo)",
+      "deplasman": "Dallas Mavericks (Dublin)",
+      "anahtar": "2026-12-20|miami heat saopaulo|dallas mavericks dublin",
+      "oranlar": null
+    },
+    {
+      "id": 1068101015,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:45",
+      "ev_sahibi": "AFC Bournemouth (Fox)",
+      "deplasman": "AC Milan (Jack)",
+      "anahtar": "2026-12-20|bournemouth fox|ac milan jack",
+      "oranlar": null
+    },
+    {
+      "id": 1068063461,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:00",
       "ev_sahibi": "AC Milan (Jack)",
-      "deplasman": "Olympique Lyonnais (Rossi)",
-      "anahtar": "2026-12-20|ac milan jack|olympique lyonnais rossi",
+      "deplasman": "Besiktas Istanbul (Banega)",
+      "anahtar": "2026-12-20|ac milan jack|besiktas istanbul banega",
       "oranlar": null
     },
     {
-      "id": 1067958461,
+      "id": 1068101079,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
+      "saat_tr": "01:45",
       "ev_sahibi": "RC Celta de Vigo (Tifosi)",
-      "deplasman": "AFC Bournemouth (Fox)",
-      "anahtar": "2026-12-20|rc celta de vigo tifosi|bournemouth fox",
-      "oranlar": null
-    },
-    {
-      "id": 1067908321,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Sporting Cp (Eros)",
-      "deplasman": "PSV Eindhoven (Lio)",
-      "anahtar": "2026-12-19|sporting cp eros|psv eindhoven lio",
-      "oranlar": null
-    },
-    {
-      "id": 1067908309,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Atletico Madrid (Viper)",
-      "deplasman": "Manchester United FC (Amado)",
-      "anahtar": "2026-12-19|atletico madrid viper|manchester united amado",
-      "oranlar": null
-    },
-    {
-      "id": 1067988776,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Besiktas Istanbul (Banega)",
       "deplasman": "Olympique Lyonnais (Rossi)",
-      "anahtar": "2026-12-20|besiktas istanbul banega|olympique lyonnais rossi",
+      "anahtar": "2026-12-20|rc celta de vigo tifosi|olympique lyonnais rossi",
       "oranlar": null
     },
     {
-      "id": 1067988797,
+      "id": 1068081361,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:15",
-      "ev_sahibi": "Besiktas Istanbul (Banega)",
+      "saat_tr": "01:30",
+      "ev_sahibi": "Olympique Lyonnais (Rossi)",
+      "deplasman": "AC Milan (Jack)",
+      "anahtar": "2026-12-20|olympique lyonnais rossi|ac milan jack",
+      "oranlar": null
+    },
+    {
+      "id": 1068075727,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:15",
+      "ev_sahibi": "Olympique Lyonnais (Rossi)",
+      "deplasman": "Besiktas Istanbul (Banega)",
+      "anahtar": "2026-12-20|olympique lyonnais rossi|besiktas istanbul banega",
+      "oranlar": null
+    },
+    {
+      "id": 1068063491,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:15",
+      "ev_sahibi": "FC Porto (Professor)",
+      "deplasman": "RB Leipzig (Delpiero)",
+      "anahtar": "2026-12-20|porto professor|rb leipzig delpiero",
+      "oranlar": null
+    },
+    {
+      "id": 1068081414,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:30",
+      "ev_sahibi": "RC Celta de Vigo (Tifosi)",
+      "deplasman": "Besiktas Istanbul (Banega)",
+      "anahtar": "2026-12-20|rc celta de vigo tifosi|besiktas istanbul banega",
+      "oranlar": null
+    },
+    {
+      "id": 1068075287,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:00",
+      "ev_sahibi": "AFC Bournemouth (Fox)",
+      "deplasman": "Olympique Lyonnais (Rossi)",
+      "anahtar": "2026-12-20|bournemouth fox|olympique lyonnais rossi",
+      "oranlar": null
+    },
+    {
+      "id": 1068075713,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:15",
+      "ev_sahibi": "AFC Bournemouth (Fox)",
       "deplasman": "RC Celta de Vigo (Tifosi)",
-      "anahtar": "2026-12-20|besiktas istanbul banega|rc celta de vigo tifosi",
+      "anahtar": "2026-12-20|bournemouth fox|rc celta de vigo tifosi",
       "oranlar": null
     },
     {
-      "id": 1067988791,
+      "id": 1068063480,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:15",
-      "ev_sahibi": "Atletico Madrid (Viper)",
-      "deplasman": "FC Porto (Professor)",
-      "anahtar": "2026-12-20|atletico madrid viper|porto professor",
-      "oranlar": null
-    },
-    {
-      "id": 1067775668,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:15",
-      "ev_sahibi": "Argentina (Adriano)",
-      "deplasman": "Portugal (Noah)",
-      "anahtar": "2026-12-20|argentina adriano|portugal noah",
-      "oranlar": null
-    },
-    {
-      "id": 1067775759,
-      "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Brazil (Alexis)",
-      "deplasman": "Portugal (Noah)",
-      "anahtar": "2026-12-20|brazil alexis|portugal noah",
-      "oranlar": null
-    },
-    {
-      "id": 1067943152,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:45",
-      "ev_sahibi": "Spain (Matrix)",
-      "deplasman": "Argentina (Adriano)",
-      "anahtar": "2026-12-19|spain matrix|argentina adriano",
-      "oranlar": null
-    },
-    {
-      "id": 1067659864,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Portugal (Noah)",
-      "deplasman": "Spain (Matrix)",
-      "anahtar": "2026-12-19|portugal noah|spain matrix",
+      "saat_tr": "01:00",
+      "ev_sahibi": "Manchester United FC (Amado)",
+      "deplasman": "RB Leipzig (Delpiero)",
+      "anahtar": "2026-12-20|manchester united amado|rb leipzig delpiero",
       "oranlar": null
     },
     {
@@ -7645,12 +7150,30 @@
       "oranlar": null
     },
     {
+      "id": 1068027394,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:30",
+      "ev_sahibi": "Netherlands (Felix)",
+      "deplasman": "Portugal (Eric)",
+      "anahtar": "2026-12-20|netherlands felix|portugal eric",
+      "oranlar": null
+    },
+    {
       "id": 1067958510,
       "tarih_tr": "2026-12-20",
       "saat_tr": "02:00",
       "ev_sahibi": "Italy (George)",
       "deplasman": "Portugal (Eric)",
       "anahtar": "2026-12-20|italy george|portugal eric",
+      "oranlar": null
+    },
+    {
+      "id": 1068075221,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:00",
+      "ev_sahibi": "Portugal (Eric)",
+      "deplasman": "England (Gael)",
+      "anahtar": "2026-12-20|portugal eric|england gael",
       "oranlar": null
     },
     {
@@ -7681,6 +7204,15 @@
       "oranlar": null
     },
     {
+      "id": 1068064046,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:15",
+      "ev_sahibi": "Brazil (Odin)",
+      "deplasman": "England (Gael)",
+      "anahtar": "2026-12-20|brazil odin|england gael",
+      "oranlar": null
+    },
+    {
       "id": 1067958504,
       "tarih_tr": "2026-12-20",
       "saat_tr": "02:00",
@@ -7690,7 +7222,7 @@
       "oranlar": null
     },
     {
-      "id": 1067908327,
+      "id": 1068080694,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:30",
       "ev_sahibi": "Brazil (Odin)",
@@ -7708,6 +7240,15 @@
       "oranlar": null
     },
     {
+      "id": 1068027357,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:30",
+      "ev_sahibi": "Brazil (Odin)",
+      "deplasman": "Italy (George)",
+      "anahtar": "2026-12-20|brazil odin|italy george",
+      "oranlar": null
+    },
+    {
       "id": 1067908338,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:30",
@@ -7717,7 +7258,34 @@
       "oranlar": null
     },
     {
-      "id": 1067958467,
+      "id": 1068031384,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:45",
+      "ev_sahibi": "Netherlands (Felix)",
+      "deplasman": "Brazil (Odin)",
+      "anahtar": "2026-12-20|netherlands felix|brazil odin",
+      "oranlar": null
+    },
+    {
+      "id": 1068087358,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:35",
+      "ev_sahibi": "Nice (Splinter)",
+      "deplasman": "Brest (Kaizen)",
+      "anahtar": "2026-12-20|nice splinter|brest kaizen",
+      "oranlar": null
+    },
+    {
+      "id": 1068027494,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:35",
+      "ev_sahibi": "Toulouse (Iron)",
+      "deplasman": "Nice (Splinter)",
+      "anahtar": "2026-12-20|toulouse iron|nice splinter",
+      "oranlar": null
+    },
+    {
+      "id": 1068094915,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:35",
       "ev_sahibi": "Brest (Kaizen)",
@@ -7735,12 +7303,57 @@
       "oranlar": null
     },
     {
+      "id": 1068075753,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:20",
+      "ev_sahibi": "AS Monaco (Kristof)",
+      "deplasman": "Brest (Kaizen)",
+      "anahtar": "2026-12-20|as monaco kristof|brest kaizen",
+      "oranlar": null
+    },
+    {
+      "id": 1068027326,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:20",
+      "ev_sahibi": "Brest (Kaizen)",
+      "deplasman": "Nice (Splinter)",
+      "anahtar": "2026-12-20|brest kaizen|nice splinter",
+      "oranlar": null
+    },
+    {
+      "id": 1068037346,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:50",
+      "ev_sahibi": "AS Monaco (Kristof)",
+      "deplasman": "Nice (Splinter)",
+      "anahtar": "2026-12-20|as monaco kristof|nice splinter",
+      "oranlar": null
+    },
+    {
+      "id": 1068101097,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:45",
+      "ev_sahibi": "SSC Napoli (Felix)",
+      "deplasman": "AS Roma (Gael)",
+      "anahtar": "2026-12-20|ssc napoli felix|as roma gael",
+      "oranlar": null
+    },
+    {
       "id": 1067988810,
       "tarih_tr": "2026-12-20",
       "saat_tr": "02:05",
       "ev_sahibi": "Lens (Sebastian)",
       "deplasman": "Nice (Splinter)",
       "anahtar": "2026-12-20|lens sebastian|nice splinter",
+      "oranlar": null
+    },
+    {
+      "id": 1068037390,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:50",
+      "ev_sahibi": "Toulouse (Iron)",
+      "deplasman": "Brest (Kaizen)",
+      "anahtar": "2026-12-20|toulouse iron|brest kaizen",
       "oranlar": null
     },
     {
@@ -7753,7 +7366,16 @@
       "oranlar": null
     },
     {
-      "id": 1067887991,
+      "id": 1068101089,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:45",
+      "ev_sahibi": "Arsenal FC (Eric)",
+      "deplasman": "Real Madrid (Odin)",
+      "anahtar": "2026-12-20|arsenal eric|real madrid odin",
+      "oranlar": null
+    },
+    {
+      "id": 1068080517,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:20",
       "ev_sahibi": "AS Monaco (Kristof)",
@@ -7762,66 +7384,39 @@
       "oranlar": null
     },
     {
-      "id": 1067943151,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Aston Villa (Furious)",
-      "deplasman": "VfB Stuttgart (David)",
-      "anahtar": "2026-12-19|aston villa furious|vfb stuttgart david",
-      "oranlar": null
-    },
-    {
-      "id": 1067704230,
+      "id": 1068101054,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Spain (Matrix)",
-      "deplasman": "Brazil (Alexis)",
-      "anahtar": "2026-12-20|spain matrix|brazil alexis",
+      "saat_tr": "01:45",
+      "ev_sahibi": "Olympiacos (Delpiero)",
+      "deplasman": "Olympique Marseille (Viper)",
+      "anahtar": "2026-12-20|olympiacos delpiero|olympique marseille viper",
       "oranlar": null
     },
     {
-      "id": 1067659858,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "Brazil (Alexis)",
-      "deplasman": "Argentina (Adriano)",
-      "anahtar": "2026-12-19|brazil alexis|argentina adriano",
-      "oranlar": null
-    },
-    {
-      "id": 1067788523,
+      "id": 1068081298,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:15",
-      "ev_sahibi": "Spain (Matrix)",
-      "deplasman": "Croatia (Logan)",
-      "anahtar": "2026-12-20|spain matrix|croatia logan",
+      "saat_tr": "01:30",
+      "ev_sahibi": "Juventus (Professor)",
+      "deplasman": "Olympique Marseille (Viper)",
+      "anahtar": "2026-12-20|juventus professor|olympique marseille viper",
       "oranlar": null
     },
     {
-      "id": 1067704149,
+      "id": 1068101022,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "Portugal (Noah)",
-      "deplasman": "Croatia (Logan)",
-      "anahtar": "2026-12-20|portugal noah|croatia logan",
+      "saat_tr": "01:45",
+      "ev_sahibi": "Juventus (Professor)",
+      "deplasman": "Sl Benfica (Amado)",
+      "anahtar": "2026-12-20|juventus professor|sl benfica amado",
       "oranlar": null
     },
     {
-      "id": 1067775735,
+      "id": 1068063497,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:30",
-      "ev_sahibi": "Argentina (Adriano)",
-      "deplasman": "Croatia (Logan)",
-      "anahtar": "2026-12-20|argentina adriano|croatia logan",
-      "oranlar": null
-    },
-    {
-      "id": 1067704006,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:45",
-      "ev_sahibi": "Brazil (Alexis)",
-      "deplasman": "Croatia (Logan)",
-      "anahtar": "2026-12-19|brazil alexis|croatia logan",
+      "saat_tr": "03:00",
+      "ev_sahibi": "Netherlands (Felix)",
+      "deplasman": "Italy (George)",
+      "anahtar": "2026-12-20|netherlands felix|italy george",
       "oranlar": null
     },
     {
@@ -7834,12 +7429,75 @@
       "oranlar": null
     },
     {
-      "id": 1067887997,
+      "id": 1068075747,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:15",
+      "ev_sahibi": "Portugal (Eric)",
+      "deplasman": "Italy (George)",
+      "anahtar": "2026-12-20|portugal eric|italy george",
+      "oranlar": null
+    },
+    {
+      "id": 1068031361,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:45",
+      "ev_sahibi": "England (Gael)",
+      "deplasman": "Italy (George)",
+      "anahtar": "2026-12-20|england gael|italy george",
+      "oranlar": null
+    },
+    {
+      "id": 1068080478,
       "tarih_tr": "2026-12-20",
       "saat_tr": "01:20",
       "ev_sahibi": "Nice (Splinter)",
       "deplasman": "Toulouse (Iron)",
       "anahtar": "2026-12-20|nice splinter|toulouse iron",
+      "oranlar": null
+    },
+    {
+      "id": 1068027454,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:35",
+      "ev_sahibi": "Lens (Sebastian)",
+      "deplasman": "AS Monaco (Kristof)",
+      "anahtar": "2026-12-20|lens sebastian|as monaco kristof",
+      "oranlar": null
+    },
+    {
+      "id": 1068075759,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:20",
+      "ev_sahibi": "Nice (Splinter)",
+      "deplasman": "Lens (Sebastian)",
+      "anahtar": "2026-12-20|nice splinter|lens sebastian",
+      "oranlar": null
+    },
+    {
+      "id": 1068063515,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:05",
+      "ev_sahibi": "Lens (Sebastian)",
+      "deplasman": "Brest (Kaizen)",
+      "anahtar": "2026-12-20|lens sebastian|brest kaizen",
+      "oranlar": null
+    },
+    {
+      "id": 1068063509,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:05",
+      "ev_sahibi": "AS Monaco (Kristof)",
+      "deplasman": "Toulouse (Iron)",
+      "anahtar": "2026-12-20|as monaco kristof|toulouse iron",
+      "oranlar": null
+    },
+    {
+      "id": 1068087364,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "03:35",
+      "ev_sahibi": "Toulouse (Iron)",
+      "deplasman": "Lens (Sebastian)",
+      "anahtar": "2026-12-20|toulouse iron|lens sebastian",
       "oranlar": null
     },
     {
@@ -7858,6 +7516,15 @@
       "ev_sahibi": "Brest (Kaizen)",
       "deplasman": "AS Monaco (Kristof)",
       "anahtar": "2026-12-20|brest kaizen|as monaco kristof",
+      "oranlar": null
+    },
+    {
+      "id": 1068027336,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "02:20",
+      "ev_sahibi": "Lens (Sebastian)",
+      "deplasman": "Toulouse (Iron)",
+      "anahtar": "2026-12-20|lens sebastian|toulouse iron",
       "oranlar": null
     },
     {
@@ -7897,30 +7564,21 @@
       "oranlar": null
     },
     {
-      "id": 1067958447,
+      "id": 1068063473,
       "tarih_tr": "2026-12-20",
-      "saat_tr": "00:00",
-      "ev_sahibi": "AS Roma (Potter)",
-      "deplasman": "Atletico Madrid (Viper)",
-      "anahtar": "2026-12-20|as roma potter|atletico madrid viper",
-      "oranlar": null
-    },
-    {
-      "id": 1067958395,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:45",
-      "ev_sahibi": "AS Roma (Potter)",
-      "deplasman": "FC Porto (Professor)",
-      "anahtar": "2026-12-19|as roma potter|porto professor",
-      "oranlar": null
-    },
-    {
-      "id": 1067908315,
-      "tarih_tr": "2026-12-19",
-      "saat_tr": "23:30",
-      "ev_sahibi": "RB Leipzig (Delpiero)",
+      "saat_tr": "01:00",
+      "ev_sahibi": "FC Porto (Professor)",
       "deplasman": "AS Roma (Potter)",
-      "anahtar": "2026-12-19|rb leipzig delpiero|as roma potter",
+      "anahtar": "2026-12-20|porto professor|as roma potter",
+      "oranlar": null
+    },
+    {
+      "id": 1068063735,
+      "tarih_tr": "2026-12-20",
+      "saat_tr": "01:15",
+      "ev_sahibi": "Atletico Madrid (Viper)",
+      "deplasman": "AS Roma (Potter)",
+      "anahtar": "2026-12-20|atletico madrid viper|as roma potter",
       "oranlar": null
     },
     {
