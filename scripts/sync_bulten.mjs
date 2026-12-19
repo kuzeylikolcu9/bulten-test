@@ -42,21 +42,24 @@ function parseTeams(name) {
   return { home: null, away: null };
 }
 
-function isMatchEvent(item) {
-  if (!item || typeof item !== "object") return false;
-  if (item.TYPE === -1 || item.GT === -1) return false;
+function isOutrightEvent(item) {
+  if (!item || typeof item !== "object") return true;
+  if (item.TYPE === -1 || item.GT === -1) return true;
 
   const rawName = String(item.ENN ?? item.N ?? "").trim();
   const lower = rawName.toLowerCase();
   if (rawName.includes("?") || OUTRIGHT_KEYWORDS.some((kw) => lower.includes(kw))) {
-    return false;
+    return true;
   }
 
-  const teams = parseTeams(rawName);
-  const home = item.HN ?? item.HOME ?? teams.home;
-  const away = item.AN ?? item.AWAY ?? teams.away;
+  const msa = Array.isArray(item.MSA) ? item.MSA : [];
+  const hasOutrightMarket = msa.some((m) => {
+    const mn = String(m?.MN ?? "").toLowerCase();
+    return mn.includes("şampiyon") || mn.includes("kim olur");
+  });
+  if (hasOutrightMarket && !parseTeams(rawName).home) return true;
 
-  return Boolean(home && away);
+  return false;
 }
 
 function toTrDate(ts, rawDate) {
@@ -79,6 +82,39 @@ function toTrDate(ts, rawDate) {
   }
   const m = String(rawDate || "").trim().match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
   return { tarih_tr: m ? `${m[3]}-${m[2]}-${m[1]}` : null, saat_tr: null };
+}
+
+function extractMarkets(item) {
+  const markets = [];
+
+  const pushMarketList = (arr, source) => {
+    if (!Array.isArray(arr)) return;
+    for (const m of arr) {
+      if (!m || typeof m !== "object") continue;
+      const secenekler = Array.isArray(m.OCA)
+        ? m.OCA.map((o) => ({
+            no: o?.N ?? null,
+            ad: o?.ON ?? null,
+            oran: o?.O ?? null
+          }))
+        : [];
+
+      markets.push({
+        kaynak: source,
+        id: m.ID ?? null,
+        pazar_no: m.NO ?? null,
+        pazar: m.MN ?? null,
+        tur: m.MT ?? null,
+        mbs: m.MBS ?? null,
+        secenekler
+      });
+    }
+  };
+
+  pushMarketList(item.MSA, "MSA");
+  pushMarketList(item.MA, "MA");
+
+  return markets;
 }
 
 function buildLeagueMap(sg) {
@@ -109,48 +145,52 @@ async function run() {
   const data = await res.json();
   const sg = data?.sg ?? {};
   const rawEvents = Array.isArray(sg.EA) ? sg.EA : [];
-  const rawEwma = Array.isArray(sg.EWMA) ? sg.EWMA : [];
   const leagueMap = buildLeagueMap(sg);
 
-  console.log("EA[0] FULL:", JSON.stringify(rawEvents[0] ?? null));
-  console.log("EWMA FULL:", JSON.stringify(rawEwma.slice(0, 3)));
-  console.log("SG top keys:", Object.keys(data ?? {}), "| sg keys:", Object.keys(sg));
+  const matches = rawEvents
+    .filter((item) => !isOutrightEvent(item))
+    .map((item) => {
+      const rawName = String(item.ENN ?? item.N ?? "").trim();
+      const teams = parseTeams(rawName);
+      const ev_sahibi = item.HN ?? item.HOME ?? teams.home ?? null;
+      const deplasman = item.AN ?? item.AWAY ?? teams.away ?? null;
+      const dt = toTrDate(item.ESD, item.D);
+      const saat_tr = dt.saat_tr ?? (item.T ? String(item.T).trim() : null);
 
-  const matches = rawEvents.filter(isMatchEvent).map((item) => {
-    const id = item.EV ?? item.C ?? null;
-    const rawName = String(item.ENN ?? item.N ?? "").trim();
-    const teams = parseTeams(rawName);
-    const ev_sahibi = item.HN ?? item.HOME ?? teams.home;
-    const deplasman = item.AN ?? item.AWAY ?? teams.away;
-    const dt = toTrDate(item.ESD, item.D);
-    const saat_tr = dt.saat_tr ?? (item.T ? String(item.T).trim() : null);
+      const lc = item.LC ?? null;
+      const lig = (lc != null ? leagueMap.get(String(lc)) : null) ?? item.LN ?? null;
+      const pazarlar = extractMarkets(item);
 
-    const lid = item.LID ?? item.L ?? null;
-    const lig = (lid != null ? leagueMap.get(String(lid)) : null) ?? item.LN ?? null;
+      return {
+        id: item.EV ?? item.C ?? null,
+        kod: item.C ?? null,
+        lig_kodu: lc,
+        lig,
+        tarih_tr: dt.tarih_tr,
+        saat_tr,
+        ev_sahibi,
+        deplasman,
+        anahtar:
+          dt.tarih_tr && ev_sahibi && deplasman
+            ? `${dt.tarih_tr}|${normText(ev_sahibi)}|${normText(deplasman)}`
+            : null,
+        pazar_sayisi: pazarlar.length,
+        oranlar: pazarlar
+      };
+    })
+    .filter((m) => m.ev_sahibi && m.deplasman);
 
-    return {
-      id,
-      kod: item.C ?? null,
-      lig_id: lid,
-      lig,
-      tarih_tr: dt.tarih_tr,
-      saat_tr,
-      ev_sahibi,
-      deplasman,
-      anahtar: dt.tarih_tr ? `${dt.tarih_tr}|${normText(ev_sahibi)}|${normText(deplasman)}` : null,
-      oranlar: null
-    };
-  });
-
+  const oranli = matches.filter((m) => m.pazar_sayisi > 0).length;
   const output = {
     updatedAt: new Date().toISOString(),
+    drawNo: sg.drawNo ?? null,
     count: matches.length,
-    oranli_mac_sayisi: 0,
+    oranli_mac_sayisi: oranli,
     matches
   };
 
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(output, null, 2), "utf8");
-  console.log("Maç sayısı:", matches.length, "| Lig eşleşen:", matches.filter((m) => m.lig).length);
+  console.log("Maç sayısı:", matches.length, "| Oranlı maç:", oranli);
 }
 
 run().catch((err) => {
