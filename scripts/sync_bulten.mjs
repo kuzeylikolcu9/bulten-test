@@ -81,53 +81,18 @@ function toTrDate(ts, rawDate) {
   return { tarih_tr: m ? `${m[3]}-${m[2]}-${m[1]}` : null, saat_tr: null };
 }
 
-function collectCandidateIdValues(row) {
-  const ids = new Set();
-  const walk = (obj, depth = 0) => {
-    if (!obj || typeof obj !== "object" || depth > 2) return;
-    for (const [k, v] of Object.entries(obj)) {
-      if (["EV", "EVID", "EVENT_ID", "eventId", "MATCH_ID", "matchId", "C", "ID"].includes(k)) {
-        if (typeof v === "string" || typeof v === "number") ids.add(String(v));
-      } else if (v && typeof v === "object" && !Array.isArray(v)) {
-        walk(v, depth + 1);
-      }
-    }
-  };
-  walk(row);
-  return [...ids];
-}
-
-function buildAllMarketsIndex(sg) {
-  const byEvent = new Map();
-  const arraySummary = {};
-
-  for (const [arrKey, val] of Object.entries(sg)) {
-    if (!Array.isArray(val)) continue;
-    arraySummary[arrKey] = {
-      len: val.length,
-      sampleKeys: val[0] && typeof val[0] === "object" ? Object.keys(val[0]).slice(0, 12) : []
-    };
-    if (arrKey === "EA" || val.length === 0) continue;
-
-    for (const row of val) {
-      if (!row || typeof row !== "object") continue;
-      const ids = collectCandidateIdValues(row);
-      if (ids.length === 0) continue;
-
-      const marketCode = String(
-        row.MKT ?? row.MT ?? row.MARKET_ID ?? row.MARKET ?? row.TYPE ?? row.GT ?? arrKey
-      );
-
-      for (const id of ids) {
-        const bucket = byEvent.get(id) ?? {};
-        bucket[marketCode] = bucket[marketCode] ?? [];
-        bucket[marketCode].push({ kaynak_dizi: arrKey, ...row });
-        byEvent.set(id, bucket);
-      }
+function buildLeagueMap(sg) {
+  const map = new Map();
+  const la = Array.isArray(sg.LA) ? sg.LA : [];
+  for (const row of la) {
+    if (!row || typeof row !== "object") continue;
+    const lid = row.LID ?? row.ID;
+    const name = row.N ?? row.NAME;
+    if (lid != null && name) {
+      map.set(String(lid), String(name).trim());
     }
   }
-
-  return { byEvent, arraySummary };
+  return map;
 }
 
 async function run() {
@@ -144,9 +109,12 @@ async function run() {
   const data = await res.json();
   const sg = data?.sg ?? {};
   const rawEvents = Array.isArray(sg.EA) ? sg.EA : [];
-  const { byEvent, arraySummary } = buildAllMarketsIndex(sg);
+  const rawEwma = Array.isArray(sg.EWMA) ? sg.EWMA : [];
+  const leagueMap = buildLeagueMap(sg);
 
-  console.log("SG dizileri:", JSON.stringify(arraySummary));
+  console.log("EA[0] FULL:", JSON.stringify(rawEvents[0] ?? null));
+  console.log("EWMA FULL:", JSON.stringify(rawEwma.slice(0, 3)));
+  console.log("SG top keys:", Object.keys(data ?? {}), "| sg keys:", Object.keys(sg));
 
   const matches = rawEvents.filter(isMatchEvent).map((item) => {
     const id = item.EV ?? item.C ?? null;
@@ -157,36 +125,32 @@ async function run() {
     const dt = toTrDate(item.ESD, item.D);
     const saat_tr = dt.saat_tr ?? (item.T ? String(item.T).trim() : null);
 
-    const keys = [item.EV, item.C, item.ID].filter((x) => x != null).map(String);
-    let oranlar = null;
-    for (const k of keys) {
-      if (byEvent.has(k)) {
-        oranlar = byEvent.get(k);
-        break;
-      }
-    }
+    const lid = item.LID ?? item.L ?? null;
+    const lig = (lid != null ? leagueMap.get(String(lid)) : null) ?? item.LN ?? null;
 
     return {
       id,
+      kod: item.C ?? null,
+      lig_id: lid,
+      lig,
       tarih_tr: dt.tarih_tr,
       saat_tr,
       ev_sahibi,
       deplasman,
       anahtar: dt.tarih_tr ? `${dt.tarih_tr}|${normText(ev_sahibi)}|${normText(deplasman)}` : null,
-      oranlar
+      oranlar: null
     };
   });
 
-  const oranli = matches.filter((m) => m.oranlar != null).length;
   const output = {
     updatedAt: new Date().toISOString(),
     count: matches.length,
-    oranli_mac_sayisi: oranli,
+    oranli_mac_sayisi: 0,
     matches
   };
 
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(output, null, 2), "utf8");
-  console.log("Maç sayısı:", matches.length, "| Oranlı maç:", oranli);
+  console.log("Maç sayısı:", matches.length, "| Lig eşleşen:", matches.filter((m) => m.lig).length);
 }
 
 run().catch((err) => {
